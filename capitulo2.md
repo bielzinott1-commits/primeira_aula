@@ -462,7 +462,7 @@ Neste capítulo você aprendeu:
 * O papel do sistema operacional.
 * O que são processos e threads.
 
-Esses conceitos são a base para compreender como seus programas interagem com o computador e por que determinadas escolhas de código impactam o desempenho.
+Esses conceitos são a base para compreender como seus programas interagem com o computador e porquê determinadas escolhas de código impactam o desempenho.
 
 ---
 
