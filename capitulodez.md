@@ -930,3 +930,5 @@ Agora você não apenas sabe criar código, mas entende como criar **software or
 
 No **Capítulo 11**, vamos estudar **Algoritmos e Lógica de Programação**, a base de todo desenvolvedor. Você aprenderá como pensar como um programador, criar soluções, trabalhar com variáveis, condições, loops, funções, estruturas de dados e resolver problemas reais através do código.
 
+para acessar o capitulo 11 do volume 2 acesse este link "[volume 2](https://github.com/bielzinott1-commits/M-DULO-2-Fundamentos-da-Programa-o)"
+
